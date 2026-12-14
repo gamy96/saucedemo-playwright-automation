@@ -118,18 +118,6 @@ npm run report
 
 ## 19. Future improvements
 Accessibility checks (axe), visual comparison for `visual_user`, mobile viewport projects, sharded CI, trend reporting.
-
-## 20. Publish to GitHub (username: gamy96)
-1. Create an empty repository named `saucedemo-playwright-automation` at https://github.com/new (no README/.gitignore).
-2. In the project folder:
-```powershell
-git init
-git add .
-git commit -m "Add SauceDemo Playwright automation project"
-git branch -M main
-git remote add origin https://github.com/gamy96/saucedemo-playwright-automation.git
-git push -u origin main
-```
 3. Open the **Actions** tab to see the workflow run. Do this after your first successful local run.
 
 ## Troubleshooting: `page.goto: Timeout exceeded`
